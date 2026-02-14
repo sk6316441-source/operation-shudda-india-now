@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Raise Complaint | Shudda India</title>
+
+<style>
+body{
+    font-family:Arial, sans-serif;
+    background:#f9f8ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.form-box{
+    background:white;
+    padding:30px 40px;
+    border-radius:15px;
+    width:400px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+h2{text-align:center;color:#ea4c89;}
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:6px;
+    margin-bottom:15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:20px;
+    background:#ea4c89;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+<h2>Raise Complaint</h2>
+
+<form action="#" method="POST" enctype="multipart/form-data">
+  <label>Name</label>
+  <input type="text" placeholder="Enter your name" required>
+
+  <label>Address</label>
+  <input type="text" placeholder="Enter your address" required>
+
+  <label>Problem</label>
+  <textarea placeholder="Describe the issue" required></textarea>
+
+  <label>Location</label>
+  <input type="text" placeholder="Where did it happen?" required>
+
+  <label>Upload File</label>
+  <input type="file">
+
+  <button type="submit">Submit Complaint</button>
+</form>
+
+</div>
+
+</body>
+</html>

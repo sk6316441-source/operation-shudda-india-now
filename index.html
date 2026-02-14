@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Operation Shudda India</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+    margin:0;
+    min-height:100vh;
+    background:#f9f8ff;
+}
+
+/* Navbar */
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+}
+.logo{font-size:26px;font-weight:700;color:#ea4c89;}
+.nav a{text-align:center;margin-left:25px;text-decoration:none;color:#222;font-weight:500;}
+.btn{
+    padding:10px 20px;
+    border-radius:25px;
+    background:#111;
+    color:#fff;
+}
+
+/* Hero Layout */
+.hero{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    padding:60px;
+}
+.hero-left{max-width:520px;}
+.hero-left h1{
+    font-size:52px;
+    line-height:1.2;
+}
+.hero-left p{color:#555;margin:15px 0 30px;}
+
+.search{
+    display:flex;
+    background:#fff;
+    border-radius:40px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    padding:8px;
+}
+.search input{
+    border:none;
+    outline:none;
+    flex:1;
+    padding:14px 20px;
+    font-size:16px;
+}
+.search button{
+    border:none;
+    border-radius:50%;
+    width:45px;
+    height:45px;
+    background:#ea4c89;
+    color:#fff;
+    cursor:pointer;
+}
+
+/* Login Cards */
+.cards{
+    display:flex;
+    gap:20px;
+    margin-top:40px;
+}
+.card{
+    background:#fff;
+    padding:25px;
+    width:180px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    text-align:center;
+    cursor:pointer;
+    position:relative;
+}
+.card h3{margin-bottom:10px;}
+.card p{margin:0;}
+.card input{
+    width:100%;
+    padding:8px;
+    margin:6px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+.card button{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    background:#ea4c89;
+    color:white;
+    cursor:pointer;
+}
+
+/* Login Boxes */
+.login-box{
+    display:none;
+    background:#fff;
+    padding:15px;
+    width:180px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    text-align:center;
+    position:absolute;
+    top:110%; /* directly below the card */
+    left:0;
+    z-index:10;
+}
+
+.login-box input{
+    width:100%;
+    padding:8px;
+    margin:6px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.login-box button{
+    width:100%;
+    padding:8px;
+    border:none;
+    border-radius:10px;
+    background:#ea4c89;
+    color:white;
+    cursor:pointer;
+}
+
+/* Right Image */
+.hero-right img{
+    width:700px;
+    border-radius:40px;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+.box-slider{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.box-slider h2{
+    margin-bottom:20px;
+}
+
+.box-track{
+    display:flex;
+    gap:15px;
+    animation: scroll 30s linear infinite;
+}
+
+.box{
+    min-width:220px;
+    height:150px;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    background:#fff;
+}
+
+.box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+.king {
+    color: red;
+}
+
+/* Animation */
+@keyframes scroll{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(-1200px);}
+}
+</style>
+</head>
+<body>
+
+<div class="nav">
+    <div class="logo">Shudda India</div>
+    <div>
+        <a href="people.html">Raise complaint</a>
+        <a href="social-issues.html">Problems</a>
+    </div>
+</div>
+
+<div class="hero">
+<div class="hero-left">
+    <h1>Discover Clean Governance</h1>
+    <p>Report corruption, track public projects, and bring transparency to India.</p>
+
+    <div class="search">
+        <input type="text" placeholder="Search projects, roads, complaints...">
+        <button>🔍</button>
+    </div>
+
+    <div class="cards">
+        <!-- People -->
+        <div class="card" onclick="toggleBox(this)">
+            <h3>People</h3>
+            <p>Click to Login</p>
+            <form class="login-box" action="people.html">
+                <input type="text" placeholder="Aadhaar">
+                <input type="password" placeholder="Password">
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <!-- DC -->
+        <div class="card" onclick="toggleBox(this)">
+            <h3>DC</h3>
+            <p>Click to Login</p>
+            <form class="login-box" action="dc.html">
+                <input type="text" placeholder="ID">
+                <input type="password" placeholder="Password">
+                <button type="submit">Login</button>
+            </form>
+        </div>
+
+        <!-- Admin -->
+        <div class="card" onclick="toggleBox(this)">
+            <h3>Admin</h3>
+            <p>Click to Login</p>
+            <form class="login-box" action="admin.html">
+                <input type="text" placeholder="Admin ID">
+                <input type="password" placeholder="Password">
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="hero-right">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS7xVe6Z9B2aJkphjY9Po2x5BodKWqJn-scQ&s">
+</div>
+</div>
+<br>
+<br>
+<br>
+<p class="king"><center>🟤LIVE NEWS</center></p>
+<div class="box-track">
+    <!-- images -->
+    <div class="box"><img src="imageswwww.jpg"></div>
+    <div class="box"><img src="imagesqqqqqqq.jpg"></div>
+    <div class="box"><img src="deccanherald_2025-12-07_ww7hhab0_file83l8b4kn15x1bhz7k8zk.jpg"></div>
+    <div class="box"><img src="corruption-in-india.webp"></div>
+    <div class="box"><img src="170802295406.jpg"></div>
+    <div class="box"><img src="a503d560-11e3-4dfe-8bf7-0fc5df4331f8_w408_r1_s.avif"></div>
+    <div class="box"><img src="imagesttttttt.jpg"></div>
+    <div class="box"><img src="imagesddddd.jpg"></div>
+    <div class="box"><img src="imagesaaaaaaaaaaa.jpg"></div>
+    <div class="box"><img src="imagesqqqqqqqqqqqqqqq.jpg"></div>
+    <div class="box"><img src="govt_school_20111114-300x199.jpg"></div>
+    <div class="box"><img src="imagesrrrrrrrrrr.jpg"></div>
+    <div class="box"><img src="imagesasasa.jpg"></div>
+    <div class="box"><img src="imageswewew.jpg"></div>
+    <div class="box"><img src="unemployment-rate-in-India.jpg"></div>
+    <div class="box"><img src="imagesaqaq.jpg"></div>
+    <div class="box"><img src="imagesytttt.jpg"></div>
+    <div class="box"><img src="imagesreeee.jpg"></div>
+    <div class="box"><img src="heres-what-we-know-for-sure-about-jobs-in-india.avif"></div>
+</div>
+
+<script>
+function toggleBox(card){
+    // hide other open boxes
+    document.querySelectorAll('.login-box').forEach(box => {
+        if(!card.contains(box)){
+            box.style.display = 'none';
+        }
+    });
+
+    // toggle this card's login box
+    let box = card.querySelector('.login-box');
+    box.style.display = (box.style.display === 'block') ? 'none' : 'block';
+}
+</script>
+
+</body>
+</html>
